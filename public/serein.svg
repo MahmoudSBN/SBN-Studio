@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640"><defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#e5dce4"/><stop offset="1" stop-color="#b8a8b7"/></linearGradient>
+  <linearGradient id="glass"><stop stop-color="#322237"/><stop offset=".14" stop-color="#68465f"/><stop offset=".28" stop-color="#856277"/><stop offset=".48" stop-color="#57374f"/><stop offset=".82" stop-color="#37243c"/><stop offset="1" stop-color="#251e30"/></linearGradient>
+  <linearGradient id="cap"><stop stop-color="#2b252d"/><stop offset=".22" stop-color="#5a4b58"/><stop offset=".6" stop-color="#342b37"/><stop offset="1" stop-color="#211b24"/></linearGradient>
+  <linearGradient id="paper"><stop stop-color="#d4c3cf"/><stop offset=".25" stop-color="#f3e7e8"/><stop offset="1" stop-color="#dacbd6"/></linearGradient>
+  <filter id="s" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="18"/></filter><filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".72" numOctaves="3" stitchTiles="stitch"/></filter>
+</defs>
+<path fill="url(#bg)" d="M0 0h800v640H0z"/>
+<path d="M0 455 800 411v229H0z" fill="#d0c0cb" opacity=".5"/>
+<path d="m246 535 200 35 274-74-241-34z" fill="#5f4c5d" opacity=".4" filter="url(#s)"/>
+<g transform="translate(395 114)">
+  <path d="M0 30 98 0 176 25 77 56z" fill="#e2d4df"/>
+  <path d="M0 30 77 56v350L0 380z" fill="#b9a4b5"/>
+  <path d="M77 56 176 25v350l-99 31z" fill="#d2bdce"/>
+  <path d="M89 112 165 88" stroke="#a48ea1" stroke-width="1"/>
+  <text x="90" y="147" transform="rotate(-17 90 147)" font-family="Georgia,serif" font-size="28" letter-spacing="-2" fill="#4a364b">Serein</text>
+  <text x="92" y="340" transform="rotate(-17 92 340)" font-family="Arial,sans-serif" font-size="7" letter-spacing="1.2" fill="#59475b">FACE SERUM</text>
+</g>
+<g transform="translate(235 165)">
+  <ellipse cx="80" cy="359" rx="81" ry="13" fill="#594455" opacity=".35"/>
+  <path d="M18 113 Q18 92 40 80 L44 63h74l4 17q22 12 22 33v221q0 24-63 26-63-2-63-26z" fill="url(#glass)"/>
+  <ellipse cx="81" cy="64" rx="38" ry="10" fill="#795c70"/>
+  <path d="M42 28q39-12 78 0v37q-39 14-78 0z" fill="url(#cap)"/>
+  <ellipse cx="81" cy="28" rx="39" ry="10" fill="#62515e"/>
+  <path d="M55 22v-8Q55 0 81 0t26 14v8q-26 10-52 0" fill="url(#cap)"/>
+  <path d="M19 153q62 13 124 0v128q-62 15-124 0z" fill="url(#paper)"/>
+  <text x="81" y="207" text-anchor="middle" font-family="Georgia,serif" font-size="34" letter-spacing="-2" fill="#443447">Serein</text>
+  <path d="M53 219h56" stroke="#9e899b" stroke-width=".8"/>
+  <text x="81" y="238" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" letter-spacing="1.3" fill="#584759">FACE SERUM</text>
+  <text x="81" y="268" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" fill="#584759">30 ML / 1 FL OZ</text>
+  <path d="M30 117v23m0 151v35" stroke="#b68b9e" stroke-width="3" opacity=".35" stroke-linecap="round"/>
+</g>
+<path d="M0 0h800v640H0z" filter="url(#grain)" opacity=".04" style="mix-blend-mode:multiply"/></svg>

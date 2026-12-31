@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640"><defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#e8e0d4"/><stop offset="1" stop-color="#bfb3a1"/></linearGradient>
+  <linearGradient id="cover" x2=".8" y2="1"><stop stop-color="#3c403b"/><stop offset="1" stop-color="#151d1c"/></linearGradient>
+  <linearGradient id="concrete" x2="1" y2=".7"><stop stop-color="#d7d4c6"/><stop offset="1" stop-color="#706f62"/></linearGradient>
+  <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="19"/></filter>
+  <filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".72" numOctaves="3" stitchTiles="stitch"/></filter>
+</defs>
+<path fill="url(#bg)" d="M0 0h800v640H0z"/>
+<path d="M0 420 800 200v440H0z" fill="#d6cbb9" opacity=".22"/>
+<g transform="translate(413 316) rotate(-12)">
+  <rect x="-193" y="-238" width="408" height="508" rx="4" fill="#3e3325" opacity=".45" filter="url(#shadow)" transform="translate(17 19)"/>
+  <path d="M-194-238h389v490h-389z" fill="#242824"/>
+  <path d="M-185 239h382v17h-382z" fill="#c8c1ae"/>
+  <path d="M-185 244h382m-382 5h382m-382 4h382" stroke="#938c7b" stroke-width="1"/>
+  <path d="M-195-243h390v482h-390z" fill="url(#cover)"/>
+  <path d="M-195-243h9v482h-9z" fill="#596057" opacity=".6"/>
+  <text x="-166" y="-199" fill="#e2dfd1" font-family="Arial,sans-serif" font-size="9" letter-spacing="3">ARCHITECTURE / 01</text>
+  <text x="-168" y="-140" fill="#e7e2d3" font-family="Georgia,serif" font-size="47" letter-spacing="-3">Aster House</text>
+  <path d="M-166 104  -62 -52  71 -92  164 -39  164 119  22 182z" fill="#202823"/>
+  <path d="M-166 104 -62 -52  35 -22  22 182z" fill="url(#concrete)"/>
+  <path d="M-62 -52 71 -92 164 -39 35 -22z" fill="#b9b7a6"/>
+  <path d="M35 -22 164 -39 164 119 22 182z" fill="#676b5c"/>
+  <g fill="none" stroke="#454c42" stroke-width="2" opacity=".85">
+    <path d="M-62 -52 L35 -22"/><path d="M-70 -40 L33.9 -5"/><path d="M-78 -28 L32.8 12"/><path d="M-86 -16 L31.7 29"/><path d="M-94 -4 L30.6 46"/><path d="M-102 8 L29.5 63"/><path d="M-110 20 L28.4 80"/><path d="M-118 32 L27.299999999999997 97"/><path d="M-126 44 L26.2 114"/><path d="M-134 56 L25.1 131"/><path d="M-142 68 L24 148"/><path d="M-150 80 L22.9 165"/>
+    <path d="M38 -22 L26 177"/><path d="M51 -23.7 L41 170.5"/><path d="M64 -25.4 L56 164"/><path d="M77 -27.1 L71 157.5"/><path d="M90 -28.8 L86 151"/><path d="M103 -30.5 L101 144.5"/><path d="M116 -32.2 L116 138"/><path d="M129 -33.9 L131 131.5"/><path d="M142 -35.6 L146 125"/><path d="M155 -37.3 L161 118.5"/>
+  </g>
+  <path d="M-166 104 22 182 164 119" stroke="#dad6c5" opacity=".6" fill="none"/>
+  <text x="-165" y="216" fill="#dedbcc" font-family="Arial,sans-serif" font-size="8" letter-spacing="2">A STUDY IN STRUCTURE</text>
+</g>
+<path d="M0 0h800v640H0z" filter="url(#grain)" opacity=".045" style="mix-blend-mode:multiply"/></svg>

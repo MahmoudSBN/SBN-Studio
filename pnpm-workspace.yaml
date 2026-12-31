@@ -1,0 +1,6 @@
+packages:
+  - "."
+nodeLinker: hoisted
+enableGlobalVirtualStore: false
+storeDir: .pnpm-store
+verifyDepsBeforeRun: false
